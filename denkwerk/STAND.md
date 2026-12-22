@@ -13,9 +13,11 @@ signing-key.json. Apache-2.0 LICENSE + package.json-licentieveld toegevoegd
 geen blokkerende vondst.
 
 ## Wacht op de koning
-PR met de volledige implementatie, zodra die open staat: jouw ja voor merge
-naar main van een NIEUWE, publieke repo onder github.com/holistis.
+Jouw ja om PR #1 te mergen naar main:
+https://github.com/holistis/sponsored-recommendation-vectors/pull/1
 
 ## Volgende stap
-git init, bootstrap-commit (alleen LICENSE/.gitignore/lege README) op main,
-echte code op een feature-branch, PR openen, link voorleggen.
+Na een ja: mergen, en dan hetzelfde soort GitHub-issue/contact doen als bij
+MCP issue #28 (wie zou dit kunnen gebruiken: een AI-shopping-agent-bouwer,
+een FTC/DFA-werkgroep, of eerst gewoon zelf linken vanaf agent-receipt-verify
+en tokenizen als voorbeeld van "gaten die wij dichten").
