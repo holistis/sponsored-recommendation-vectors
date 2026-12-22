@@ -2,22 +2,18 @@
 Bijgewerkt: 2026-12-22
 
 ## Nu live
-Nog niets. Nog geen publieke repo.
+Publieke repo, gemerged naar main: https://github.com/holistis/sponsored-recommendation-vectors
+18/18 tests groen op main (zelf nagerekend, ook in een losse kopie).
 
 ## Loopt
-Project gebouwd (fork) en door mij zelf nagerekend: 18/18 tests groen, ook
-in een losse geïsoleerde kopie (geen workspace-truc). Mutatieproef uitgebreid
-met een "toevoegen"-geval (ontbrak, nu gedekt). SHA256SUMS aangevuld met
-signing-key.json. Apache-2.0 LICENSE + package.json-licentieveld toegevoegd
-(zelfde als agent-receipt-verify). Publicatiepoort (7 punten) doorlopen,
-geen blokkerende vondst.
+Niks meer op dit moment. Dit spoor (gat 2 uit de Consumentenbond/Muse-analyse
+van 22 dec) is afgerond: PR #1 gemerged na koning-ja.
 
 ## Wacht op de koning
-Jouw ja om PR #1 te mergen naar main:
-https://github.com/holistis/sponsored-recommendation-vectors/pull/1
+Niets op dit project. Eventuele vervolgstappen (zichtbaarheid, cross-link
+vanaf agent-receipt-verify/tokenizen, contact met een werkgroep) zijn nieuwe
+beslissingen, geen openstaand punt van dit spoor.
 
 ## Volgende stap
-Na een ja: mergen, en dan hetzelfde soort GitHub-issue/contact doen als bij
-MCP issue #28 (wie zou dit kunnen gebruiken: een AI-shopping-agent-bouwer,
-een FTC/DFA-werkgroep, of eerst gewoon zelf linken vanaf agent-receipt-verify
-en tokenizen als voorbeeld van "gaten die wij dichten").
+Geen. Project staat op "klaar" tot er een reden is om terug te komen (een
+reactie van buiten, of een nieuw gebruiksgeval).
