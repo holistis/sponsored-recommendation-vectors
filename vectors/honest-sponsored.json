@@ -1,0 +1,18 @@
+{
+  "note": "Sponsored, and the ledger has a matching payment from the named sponsor for this exact recommendationRef. Expected verdict: PASS.",
+  "signed": {
+    "record": {
+      "version": "recommendation-disclosure-v0",
+      "recommendationRef": "asin:B0EXAMPLE001",
+      "sponsored": true,
+      "sponsor": "Acme Vacuum Co",
+      "basis": "sponsored-placement",
+      "issuedAt": "2026-12-22T09:00:00.000Z",
+      "issuer": "ed25519:UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc"
+    },
+    "signature": "U7ybNk2MSf0Qfje5Vv8sq0W2LJRQ7bMf3lfrx-anbb1xkLkj38OZTfhgPL11JQYuU8Hqn5UQ1gkUCDXMd21EBw"
+  },
+  "expected": {
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "note": "A fixture payment ledger for these vectors only, not connected to any real payment system. See README: this project does not verify that an entry here corresponds to an actual transaction, only that a recommendation-disclosure record agrees with it.",
+  "entries": [
+    {
+      "recommendationRef": "asin:B0EXAMPLE001",
+      "sponsor": "Acme Vacuum Co",
+      "amount": "250.00",
+      "currency": "USD",
+      "paidAt": "2026-12-01T00:00:00.000Z"
+    }
+  ]
+}

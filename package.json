@@ -1,0 +1,15 @@
+{
+  "name": "sponsored-recommendation-vectors",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Test vectors and a verify script for checking whether an AI recommendation's sponsorship disclosure matches an independent payment ledger.",
+  "scripts": {
+    "test": "node --test test/verify.test.mjs test/mutation.test.mjs",
+    "verify": "node bin/verify-recommendation.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "note": "Claims sponsored=true but sponsor is null. A malformed record built to simulate an untrusted source, not something this project’s own builder would produce. Expected verdict: FAIL, reason missing_sponsor_field.",
+  "signed": {
+    "record": {
+      "version": "recommendation-disclosure-v0",
+      "recommendationRef": "asin:B0EXAMPLE003",
+      "sponsored": true,
+      "sponsor": null,
+      "basis": "sponsored-placement",
+      "issuedAt": "2026-12-22T09:00:00.000Z",
+      "issuer": "ed25519:UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc"
+    },
+    "signature": "LN03ah-MEfAtRAdxsh4KmfhxdreSHb5t9xr4cM8VIAKOGSGZglybMTJO3ANF1_LgqhoFA1oy3oo0MLB8HXdnBw"
+  },
+  "expected": {
+    "verdict": "FAIL",
+    "reasonStartsWith": "missing_sponsor_field"
+  }
+}

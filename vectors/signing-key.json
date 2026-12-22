@@ -1,0 +1,10 @@
+{
+  "note": "A real Ed25519 key pair, generated for these vectors only. Never used to sign anything that matters, never funded, never meant to be trusted.",
+  "issuer": "ed25519:UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc",
+  "privateKeyJwk": {
+    "kty": "OKP",
+    "crv": "Ed25519",
+    "x": "UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc",
+    "d": "JzLmFFSizVO-_RyiCqy1ydE1RNbUlvIBk-1VZ2BDEOk"
+  }
+}
