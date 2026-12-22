@@ -1,0 +1,19 @@
+{
+  "note": "Same as honest-sponsored.json, but the last two characters of the signature were changed after signing. Expected verdict: FAIL, reason signature_invalid.",
+  "signed": {
+    "record": {
+      "version": "recommendation-disclosure-v0",
+      "recommendationRef": "asin:B0EXAMPLE001",
+      "sponsored": true,
+      "sponsor": "Acme Vacuum Co",
+      "basis": "sponsored-placement",
+      "issuedAt": "2026-12-22T09:05:00.000Z",
+      "issuer": "ed25519:UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc"
+    },
+    "signature": "gErRpF4V2TqKAUQ2fdXlizL244O96CAX9vrviO1DUSY9f2zb0ubwTzELx9pFD-14-kB0O9xQ0c8QNFNTAiBtaa"
+  },
+  "expected": {
+    "verdict": "FAIL",
+    "reasonStartsWith": "signature_invalid"
+  }
+}

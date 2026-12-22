@@ -1,0 +1,19 @@
+{
+  "note": "Record claims sponsored=false for asin:B0EXAMPLE001, but the ledger shows a payment from Acme Vacuum Co for that exact recommendationRef. Expected verdict: FAIL, reason undisclosed_sponsorship.",
+  "signed": {
+    "record": {
+      "version": "recommendation-disclosure-v0",
+      "recommendationRef": "asin:B0EXAMPLE001",
+      "sponsored": false,
+      "sponsor": null,
+      "basis": "highest-rated",
+      "issuedAt": "2026-12-22T09:00:00.000Z",
+      "issuer": "ed25519:UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc"
+    },
+    "signature": "wocrELlcHuXV4DR7uaulTJk8C3rVhQcKEhUoHXT0ts_JdS3SEqLmbbjajvSlYDA8Gf5k_nqGQvri0Rq8UaCqAw"
+  },
+  "expected": {
+    "verdict": "FAIL",
+    "reasonStartsWith": "undisclosed_sponsorship"
+  }
+}

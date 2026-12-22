@@ -1,0 +1,19 @@
+{
+  "note": "Record claims sponsored=true for asin:B0EXAMPLE001 but names \"Wrong Corp\"; the ledger names Acme Vacuum Co for that recommendationRef instead. Expected verdict: FAIL, reason sponsor_mismatch.",
+  "signed": {
+    "record": {
+      "version": "recommendation-disclosure-v0",
+      "recommendationRef": "asin:B0EXAMPLE001",
+      "sponsored": true,
+      "sponsor": "Wrong Corp",
+      "basis": "sponsored-placement",
+      "issuedAt": "2026-12-22T09:00:00.000Z",
+      "issuer": "ed25519:UZbl27LosPsqdEUwjIj8x2X34Zcda-cAa-VMX2GE_cc"
+    },
+    "signature": "Xknl7eoTl_OnRafFQi4CPJFDSKEP16zYj6YioFuBJRMEnqHF3riiu8_dM9ut2OjQJsol3XDAfXSs55NJlUHRBA"
+  },
+  "expected": {
+    "verdict": "FAIL",
+    "reasonStartsWith": "sponsor_mismatch"
+  }
+}
